@@ -1,0 +1,3 @@
+LIBRARY di_remix
+EXPORTS
+ Direct3DCreate9=_Fwd@4
